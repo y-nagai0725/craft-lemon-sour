@@ -8,6 +8,7 @@
 - [こだわったポイント](#こだわったポイント)
 - [使用技術](#使用技術)
 - [使用フォント](#使用フォント)
+- [デザインカンプ](#デザインカンプ)
 - [各画面・機能紹介](#各画面機能紹介)
   - [OPアニメーション](#opアニメーション)
     - [Promiseを用いた同期処理](#promiseを用いた同期処理)
@@ -112,6 +113,9 @@
 ## 使用フォント
 * [Zen Maru Gothic](https://fonts.google.com/specimen/Zen+Maru+Gothic)
 * [M PLUS Rounded 1c](https://fonts.google.com/specimen/M+PLUS+Rounded+1c)
+
+## デザインカンプ
+[Figmaページ](https://www.figma.com/design/olreYUSsMFVes6zQLuItTk/craft-lemon-sour?node-id=0-1&t=5JoyfKFO3KYtxHp3-1)（Figmaページへのリンクです。閲覧のみ可能です。）
 
 ## 各画面・機能紹介
 
